@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bistro Lumière（ビストロ・リュミエール）| 表参道のカジュアルフレンチレストラン</title>
+  <meta name="description" content="表参道駅徒歩5分のカジュアルフレンチレストラン Bistro Lumière（ビストロ・リュミエール）。季節の食材を活かした本格フレンチをカジュアルに。ランチコース3,500円〜、ディナーコース6,800円〜。">
+  <meta name="keywords" content="ビストロリュミエール,表参道,フレンチレストラン,カジュアルフレンチ,ランチ,ディナー,神宮前">
+  <link rel="canonical" href="https://bistro-lumiere.example.com/">
+
+  <!-- OGP -->
+  <meta property="og:title" content="Bistro Lumière | 表参道のカジュアルフレンチレストラン">
+  <meta property="og:description" content="表参道駅徒歩5分。季節の食材を活かした本格フレンチをカジュアルに楽しめるビストロ。ランチ・ディナーのご予約受付中。">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:url" content="https://bistro-lumiere.example.com/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=80">
+  <meta property="og:site_name" content="Bistro Lumière">
+  <meta property="og:locale" content="ja_JP">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bistro Lumière | 表参道のカジュアルフレンチレストラン">
+  <meta name="twitter:description" content="表参道駅徒歩5分。季節の食材を活かした本格フレンチをカジュアルに楽しめるビストロ。">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=80">
+
+  <!-- 構造化データ（JSON-LD） -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Bistro Lumière（ビストロ・リュミエール）",
+    "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=80",
+    "url": "https://bistro-lumiere.example.com/",
+    "telephone": "03-1234-5678",
+    "servesCuisine": "フレンチ",
+    "priceRange": "¥¥",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "神宮前3-12-8",
+      "addressLocality": "渋谷区",
+      "addressRegion": "東京都",
+      "postalCode": "150-0001",
+      "addressCountry": "JP"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 35.6695,
+      "longitude": 139.7075
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "11:30",
+        "closes": "14:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "18:00",
+        "closes": "22:00"
+      }
+    ],
+    "menu": "https://bistro-lumiere.example.com/#menu",
+    "acceptsReservations": "True"
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ========== ヘッダー ========== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="#" class="header__logo">Bistro Lumière</a>
+      <button class="header__menu-btn" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="header__nav" id="globalNav">
+        <ul>
+          <li><a href="#concept">Concept</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#info">Info</a></li>
+          <li><a href="#reserve" class="header__nav-cta">Reservation</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+  <!-- ========== 1. ヒーローセクション ========== -->
+  <section class="hero" id="hero" role="img" aria-label="フレンチ料理の美しいプレート">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__sub">Casual French Restaurant</p>
+      <h1 class="hero__title">Bistro Lumière</h1>
+      <p class="hero__desc">日常に、小さなフランスを。</p>
+      <a href="#reserve" class="btn btn--primary">席を予約する</a>
+    </div>
+  </section>
+
+  <!-- ========== 2. コンセプト ========== -->
+  <section class="concept section" id="concept">
+    <div class="container">
+      <h2 class="section__title">Concept<span class="section__title-ja">コンセプト</span></h2>
+      <div class="concept__body">
+        <div class="concept__image">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80" alt="レストランの温かみのあるインテリア" loading="lazy">
+        </div>
+        <div class="concept__text">
+          <h3 class="concept__heading">気取らない、でも本格的なフレンチを。</h3>
+          <p>
+            Bistro Lumière（ビストロ・リュミエール）は、「光」を意味するフランス語から名付けられました。
+            パリの街角にあるビストロのように、気軽に立ち寄れる温かな空間で、
+            季節の食材を活かした本格フレンチをお届けします。
+          </p>
+          <p>
+            大切な人との特別な時間にも、仕事帰りのご褒美ディナーにも。
+            肩肘張らずに楽しめる、あなたの日常に寄り添うレストランです。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 3. メニュー表 ========== -->
+  <section class="menu section section--dark" id="menu">
+    <div class="container">
+      <h2 class="section__title">Menu<span class="section__title-ja">メニュー</span></h2>
+      <p class="section__subtitle">旬の食材を使ったシェフのおすすめ</p>
+
+      <div class="menu__grid">
+        <!-- Entrée -->
+        <div class="menu__category">
+          <h3 class="menu__category-title">Entrée — 前菜</h3>
+          <ul class="menu__list">
+            <li class="menu__item">
+              <span class="menu__item-name">季節野菜のテリーヌ</span>
+              <span class="menu__item-price">¥1,200</span>
+            </li>
+            <li class="menu__item">
+              <span class="menu__item-name">鴨のリエット バゲット添え</span>
+              <span class="menu__item-price">¥1,400</span>
+            </li>
+            <li class="menu__item">
+              <span class="menu__item-name">オニオングラタンスープ</span>
+              <span class="menu__item-price">¥980</span>
+            </li>
+            <li class="menu__item">
+              <span class="menu__item-name">帆立のポワレ レモンバターソース</span>
+              <span class="menu__item-price">¥1,800</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Plat -->
+        <div class="menu__category">
+          <h3 class="menu__category-title">Plat — メイン</h3>
+          <ul class="menu__list">
+            <li class="menu__item">
+              <span class="menu__item-name">牛ほほ肉の赤ワイン煮込み</span>
+              <span class="menu__item-price">¥2,800</span>
+            </li>
+            <li class="menu__item">
+              <span class="menu__item-name">真鯛のポワレ ブールブランソース</span>
+              <span class="menu__item-price">¥2,600</span>
+            </li>
+            <li class="menu__item">
+              <span class="menu__item-name">鶏もも肉のコンフィ</span>
+              <span class="menu__item-price">¥2,200</span>
+            </li>
+            <li class="menu__item">
+              <span class="menu__item-name">仔羊のロースト ローズマリー風味</span>
+              <span class="menu__item-price">¥3,200</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Dessert -->
+        <div class="menu__category">
+          <h3 class="menu__category-title">Dessert — デセール</h3>
+          <ul class="menu__list">
+            <li class="menu__item">
+              <span class="menu__item-name">クレームブリュレ</span>
+              <span class="menu__item-price">¥800</span>
+            </li>
+            <li class="menu__item">
+              <span class="menu__item-name">タルトタタン バニラアイス添え</span>
+              <span class="menu__item-price">¥1,000</span>
+            </li>
+            <li class="menu__item">
+              <span class="menu__item-name">ガトーショコラ</span>
+              <span class="menu__item-price">¥900</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Course -->
+        <div class="menu__category menu__category--course">
+          <h3 class="menu__category-title">Course — コース</h3>
+          <ul class="menu__list">
+            <li class="menu__item">
+              <span class="menu__item-name">ランチコース（前菜＋メイン＋デセール）</span>
+              <span class="menu__item-price">¥3,500</span>
+            </li>
+            <li class="menu__item">
+              <span class="menu__item-name">ディナーコース（アミューズ＋前菜＋魚＋肉＋デセール）</span>
+              <span class="menu__item-price">¥6,800</span>
+            </li>
+            <li class="menu__item">
+              <span class="menu__item-name">シェフのおまかせコース</span>
+              <span class="menu__item-price">¥9,500</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 4. 店舗情報 ========== -->
+  <section class="info section" id="info">
+    <div class="container">
+      <h2 class="section__title">Info<span class="section__title-ja">店舗情報</span></h2>
+      <div class="info__body">
+        <div class="info__map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.169!2d139.7075!3d35.6695!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188ca4a2f3e1ed%3A0x200f1c2e950391!2z56We5a6u5YmN!5e0!3m2!1sja!2sjp!4v1"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Bistro Lumière 所在地"></iframe>
+        </div>
+        <div class="info__details">
+          <table class="info__table">
+            <tr>
+              <th>店名</th>
+              <td>Bistro Lumière（ビストロ・リュミエール）</td>
+            </tr>
+            <tr>
+              <th>住所</th>
+              <td>〒150-0001 東京都渋谷区神宮前3-12-8</td>
+            </tr>
+            <tr>
+              <th>電話</th>
+              <td><a href="tel:03-1234-5678">03-1234-5678</a></td>
+            </tr>
+            <tr>
+              <th>営業時間</th>
+              <td>
+                Lunch 11:30–14:30（L.O. 14:00）<br>
+                Dinner 18:00–22:00（L.O. 21:00）
+              </td>
+            </tr>
+            <tr>
+              <th>定休日</th>
+              <td>毎週水曜日</td>
+            </tr>
+            <tr>
+              <th>席数</th>
+              <td>32席（テラス席8席含む）</td>
+            </tr>
+            <tr>
+              <th>アクセス</th>
+              <td>東京メトロ表参道駅 A2出口より徒歩5分</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 5. 予約セクション ========== -->
+  <section class="reserve section section--dark" id="reserve">
+    <div class="container reserve__inner">
+      <h2 class="section__title">Reservation<span class="section__title-ja">ご予約</span></h2>
+      <p class="reserve__text">
+        お電話またはオンラインからご予約を承っております。<br>
+        お気軽にお問い合わせください。
+      </p>
+      <div class="reserve__buttons">
+        <a href="tel:03-1234-5678" class="btn btn--primary">電話で予約する</a>
+        <a href="#" class="btn btn--outline">オンライン予約</a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ========== フッター ========== -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__logo">Bistro Lumière</p>
+      <p class="footer__copy">&copy; 2026 Bistro Lumière. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ========== モーダル：電話番号 ========== -->
+  <div class="modal-overlay" id="phoneModal">
+    <div class="modal">
+      <div class="modal__icon">&#9742;</div>
+      <h3 class="modal__title">お電話でのご予約</h3>
+      <p class="modal__phone"><a href="tel:03-1234-5678">03-1234-5678</a></p>
+      <p class="modal__text">営業時間内にお気軽にお電話ください。<br>Lunch 11:30–14:30 ／ Dinner 18:00–22:00</p>
+      <button class="btn btn--primary modal__btn" data-close>閉じる</button>
+    </div>
+  </div>
+
+  <!-- ========== モーダル：オンライン予約 ========== -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal modal--booking">
+      <!-- Step 1: カレンダー -->
+      <div class="booking-step" id="stepDate">
+        <h3 class="modal__title">日付を選択</h3>
+        <div class="calendar">
+          <div class="calendar__header">
+            <button class="calendar__nav" id="calPrev">&lsaquo;</button>
+            <span class="calendar__month" id="calMonth"></span>
+            <button class="calendar__nav" id="calNext">&rsaquo;</button>
+          </div>
+          <div class="calendar__weekdays">
+            <span>月</span><span>火</span><span>水</span><span>木</span><span>金</span><span>土</span><span>日</span>
+          </div>
+          <div class="calendar__grid" id="calGrid"></div>
+        </div>
+      </div>
+      <!-- Step 2: 時間選択 -->
+      <div class="booking-step" id="stepTime" style="display:none">
+        <button class="booking-back" id="backToDate">&larr; 日付に戻る</button>
+        <h3 class="modal__title">時間を選択</h3>
+        <p class="booking-selected-date" id="selectedDateLabel"></p>
+        <div class="time-grid" id="timeGrid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== モーダル：予約完了 ========== -->
+  <div class="modal-overlay" id="doneModal">
+    <div class="modal">
+      <div class="modal__icon">&#10003;</div>
+      <h3 class="modal__title">予約が完了しました</h3>
+      <p class="modal__text" id="doneDetail"></p>
+      <p class="modal__text">ご来店を心よりお待ちしております。</p>
+      <button class="btn btn--primary modal__btn" data-close>閉じる</button>
+    </div>
+  </div>
+
+  <script>
+    // ハンバーガーメニュー
+    const menuBtn = document.querySelector('.header__menu-btn');
+    const nav = document.getElementById('globalNav');
+    menuBtn.addEventListener('click', () => {
+      menuBtn.classList.toggle('is-open');
+      nav.classList.toggle('is-open');
+    });
+    nav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        menuBtn.classList.remove('is-open');
+        nav.classList.remove('is-open');
+      });
+    });
+
+    // --- モーダル共通 ---
+    function openModal(id) { document.getElementById(id).classList.add('is-visible'); }
+    function closeModal(id) { document.getElementById(id).classList.remove('is-visible'); }
+
+    document.querySelectorAll('.modal-overlay').forEach(ov => {
+      ov.addEventListener('click', e => { if (e.target === ov) closeModal(ov.id); });
+    });
+    document.querySelectorAll('[data-close]').forEach(btn => {
+      btn.addEventListener('click', () => closeModal(btn.closest('.modal-overlay').id));
+    });
+
+    // --- 電話ボタン ---
+    document.querySelectorAll('.reserve__buttons .btn--primary').forEach(btn => {
+      btn.addEventListener('click', e => { e.preventDefault(); openModal('phoneModal'); });
+    });
+
+    // --- ヒーロー予約ボタン → オンライン予約へ ---
+    document.querySelector('.hero__content .btn--primary').addEventListener('click', e => {
+      e.preventDefault();
+      resetBooking();
+      openModal('bookingModal');
+    });
+
+    // --- オンライン予約ボタン ---
+    document.querySelector('.reserve__buttons .btn--outline').addEventListener('click', e => {
+      e.preventDefault();
+      resetBooking();
+      openModal('bookingModal');
+    });
+
+    // --- カレンダー ---
+    let calYear, calMonth;
+    const today = new Date();
+    calYear = today.getFullYear();
+    calMonth = today.getMonth();
+
+    const monthLabel = document.getElementById('calMonth');
+    const calGrid = document.getElementById('calGrid');
+
+    function renderCalendar() {
+      const months = ['1月','2月','3月','4月','5月','6月','7月','8月','9月','10月','11月','12月'];
+      monthLabel.textContent = calYear + '年 ' + months[calMonth];
+      calGrid.innerHTML = '';
+
+      const firstDay = new Date(calYear, calMonth, 1).getDay();
+      const offset = (firstDay === 0 ? 6 : firstDay - 1);
+      const daysInMonth = new Date(calYear, calMonth + 1, 0).getDate();
+
+      for (let i = 0; i < offset; i++) {
+        calGrid.innerHTML += '<span class="calendar__day calendar__day--empty"></span>';
+      }
+      for (let d = 1; d <= daysInMonth; d++) {
+        const date = new Date(calYear, calMonth, d);
+        const isPast = date < new Date(today.getFullYear(), today.getMonth(), today.getDate());
+        const isWed = date.getDay() === 3;
+        const disabled = isPast || isWed;
+        calGrid.innerHTML += '<button class="calendar__day' + (disabled ? ' calendar__day--disabled' : '') + '"'
+          + (disabled ? ' disabled' : '')
+          + ' data-date="' + calYear + '-' + String(calMonth+1).padStart(2,'0') + '-' + String(d).padStart(2,'0') + '"'
+          + '>' + d + '</button>';
+      }
+    }
+
+    document.getElementById('calPrev').addEventListener('click', () => {
+      calMonth--;
+      if (calMonth < 0) { calMonth = 11; calYear--; }
+      renderCalendar();
+    });
+    document.getElementById('calNext').addEventListener('click', () => {
+      calMonth++;
+      if (calMonth > 11) { calMonth = 0; calYear++; }
+      renderCalendar();
+    });
+
+    // --- 日付クリック → 時間選択 ---
+    let selectedDate = '';
+    calGrid.addEventListener('click', e => {
+      const btn = e.target.closest('.calendar__day:not(.calendar__day--disabled):not(.calendar__day--empty)');
+      if (!btn) return;
+      selectedDate = btn.dataset.date;
+      const parts = selectedDate.split('-');
+      document.getElementById('selectedDateLabel').textContent = parts[0] + '年' + parseInt(parts[1]) + '月' + parseInt(parts[2]) + '日';
+      document.getElementById('stepDate').style.display = 'none';
+      document.getElementById('stepTime').style.display = '';
+      renderTimeSlots();
+    });
+
+    // --- 時間スロット ---
+    function renderTimeSlots() {
+      const slots = ['11:30','12:00','12:30','13:00','13:30','18:00','18:30','19:00','19:30','20:00','20:30'];
+      const grid = document.getElementById('timeGrid');
+      grid.innerHTML = '';
+      slots.forEach(t => {
+        grid.innerHTML += '<button class="time-slot">' + t + '</button>';
+      });
+    }
+
+    document.getElementById('timeGrid').addEventListener('click', e => {
+      const btn = e.target.closest('.time-slot');
+      if (!btn) return;
+      const time = btn.textContent;
+      const parts = selectedDate.split('-');
+      document.getElementById('doneDetail').textContent = parts[0] + '年' + parseInt(parts[1]) + '月' + parseInt(parts[2]) + '日 ' + time;
+      closeModal('bookingModal');
+      openModal('doneModal');
+    });
+
+    // --- 戻るボタン ---
+    document.getElementById('backToDate').addEventListener('click', () => {
+      document.getElementById('stepTime').style.display = 'none';
+      document.getElementById('stepDate').style.display = '';
+    });
+
+    function resetBooking() {
+      calYear = today.getFullYear();
+      calMonth = today.getMonth();
+      renderCalendar();
+      document.getElementById('stepDate').style.display = '';
+      document.getElementById('stepTime').style.display = 'none';
+    }
+
+    renderCalendar();
+  </script>
+
+</body>
+</html>
